@@ -1,0 +1,47 @@
+MIT License
+
+Copyright (c) 2026 usedcar-sop contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+
+NOTE ON CONTENT LICENSING  (内容授权说明 — 不适用于上述 MIT 协议)
+
+The MIT license above covers the CODE in this repository only:
+index.html, css/, js/, tools/, .github/.
+
+It does NOT cover the CONTENT:
+  - the 33-step SOP text, verdict tables, traps and quotes in js/data.js
+  - the photographs in img/photos/ (47 frames cropped from the source video)
+  - the transcribed knowledge document in docs/
+
+That content is derived from the Douyin video
+《一两万的二手车怎么验车，要注意事项分享》by 南昌研究生小武,
+and remains the property of the original author. It is included here for
+study and personal use, with attribution, and without any commercial licence.
+
+If you are the original author and consider this use inappropriate, please
+open an issue and the material will be adjusted or removed promptly.
+
+上述 MIT 协议仅覆盖本仓库的**代码**（index.html、css/、js/、tools/、.github/）。
+**内容**（33 步说明、判定标准、避坑提醒、视频原话、47 张实拍照片、知识文档）
+源自抖音视频《一两万的二手车怎么验车，要注意事项分享》（UP 主：南昌研究生小武），
+版权归原作者所有，此处仅作学习与自用整理、已注明出处、未获商业授权。
+如原作者认为使用方式不合适，请提 issue，将立即调整或下架。

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>二手车检测标准 SOP · 一步步教你避坑</title>
+<meta name="description" content="按步骤一步步的二手车检测标准 SOP：纵梁、四梁六柱、漆膜仪数值、气囊、泡水、发动机、变速箱、试车、投资成本与出险记录，每一步配三维模型定位。">
+<link rel="stylesheet" href="css/style.css?v=20261204b">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">验</span>
+    <div class="brand-txt">
+      <h1>二手车检测标准 SOP</h1>
+      <p>几千到一两万块的代步车 · <span id="brandCount">32</span> 项自检手册</p>
+    </div>
+  </div>
+
+  <div class="top-progress">
+    <div class="tp-label"><span id="tpNow">1</span><span class="tp-sep">/</span><span id="tpAll">31</span> · <span id="tpPhase">准备</span></div>
+    <div class="tp-bar"><i id="tpFill" style="width:0%"></i></div>
+  </div>
+
+  <div class="top-actions">
+    <button class="tbtn" id="btnOverview" type="button">📋 总览清单</button>
+    <button class="tbtn" id="btnPrint" type="button">🖨 打印</button>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- ============ 侧边栏：步骤导航 ============ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="side-tools">
+      <div class="side-search"><input id="searchInput" type="search" placeholder="搜索检测项…" autocomplete="off"></div>
+      <div class="side-legend">
+        <span class="lg"><i class="dot ok"></i>通过</span>
+        <span class="lg"><i class="dot warn"></i>存疑</span>
+        <span class="lg"><i class="dot todo"></i>未查</span>
+      </div>
+    </div>
+    <nav class="steps" id="stepNav"></nav>
+  </aside>
+
+  <!-- ============ 主内容 ============ -->
+  <main class="main">
+
+    <!-- 单步视图 -->
+    <section class="view view-step" id="viewStep">
+      <div class="stage">
+        <div class="viewport">
+          <canvas id="threeCanvas"></canvas>
+
+          <div class="vp-overlay vp-top">
+            <div class="vp-chip" id="vpStepChip">第 1 步</div>
+            <div class="vp-hint">拖动旋转 · 滚轮缩放</div>
+          </div>
+
+          <div class="vp-overlay vp-bottom">
+            <div class="vp-views">
+              <button type="button" data-view="front" title="正前方">正前</button>
+              <button type="button" data-view="side" title="正侧面">侧面</button>
+              <button type="button" data-view="rear" title="正后方">正后</button>
+              <button type="button" data-view="top" title="俯视图">俯视</button>
+              <button type="button" data-view="q34" class="active" title="3/4 视图">3/4</button>
+            </div>
+            <div class="vp-toggles">
+              <label class="switch"><input type="checkbox" id="xrayToggle"><span>透视车身</span></label>
+              <button type="button" class="vbtn" id="btnResetView">复位视角</button>
+            </div>
+          </div>
+
+          <div class="vp-labels" id="vpLabels"></div>
+        </div>
+
+        <aside class="detail">
+          <div class="d-head">
+            <div class="d-phase" id="dPhase">阶段</div>
+            <h2 id="dTitle">标题</h2>
+            <div class="d-meta">
+              <span class="m-chip">🎬 视频约 <b id="dTime">00:00</b></span>
+              <span class="m-chip">📍 <b id="dCount">0</b> 个检测位</span>
+            </div>
+            <p class="d-purpose" id="dPurpose"></p>
+          </div>
+
+          <div class="d-block" id="dToolsWrap">
+            <h3 class="d-h3">🔧 需要的工具</h3>
+            <div class="tool-chips" id="dTools"></div>
+          </div>
+
+          <div class="d-block">
+            <h3 class="d-h3">📖 操作步骤</h3>
+            <ol class="steps-list" id="dSteps"></ol>
+          </div>
+
+          <div class="d-block" id="dPhotoWrap" hidden>
+            <h3 class="d-h3">📷 实拍标注 <span class="d-h3-sub">真实验车画面 · 红圈标出本步检查位置</span></h3>
+            <figure class="shot" id="dPhoto"></figure>
+          </div>
+
+          <div class="d-block" id="dStdWrap">
+            <h3 class="d-h3">✅ 判定标准</h3>
+            <table class="std" id="dStd"></table>
+          </div>
+
+          <div class="d-block d-tip" id="dTrapWrap">
+            <h3 class="d-h3">⚠️ 避坑提醒</h3>
+            <ul class="trap-list" id="dTraps"></ul>
+          </div>
+
+          <div class="d-block d-quote">
+            <h3 class="d-h3">🎙️ 视频原话</h3>
+            <blockquote id="dQuote"></blockquote>
+          </div>
+
+          <div class="d-block d-check">
+            <h3 class="d-h3">📝 我的检测结果</h3>
+            <div class="check-row" id="dCheck"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 总览视图 -->
+    <section class="view view-overview" id="viewOverview" hidden>
+      <div class="ov-wrap">
+        <header class="ov-head">
+          <h2>📋 二手车检测 · 全流程总览</h2>
+          <p>买几千到一两万块的二手车，只看两条主线：<b>静态没有重大事故</b>、<b>动态三大件要好</b>。其余的（钣金喷漆、小换件、投资成本）都不该动摇你的决定。</p>
+          <div class="ov-pillars">
+            <div class="pillar p1"><b>① 静态车况</b><span>纵梁 · 四梁六柱 · 切割 · 气囊 · 泡水</span></div>
+            <div class="pillar p2"><b>② 动态车况</b><span>发动机 · 变速箱 · 底盘</span></div>
+            <div class="pillar p3"><b>③ 投资成本</b><span>轮胎 · 座椅 · 顶棚 · 油漆 · 保险</span></div>
+            <div class="pillar p4"><b>④ 手续记录</b><span>过户次数 · 调表 · 出险记录</span></div>
+          </div>
+        </header>
+
+        <div class="ov-body">
+          <div class="ov-col">
+            <h3 class="ov-h3">🧰 随身工具清单</h3>
+            <ul class="ov-tools">
+              <li><b>强光手电筒</b><span>看纵梁褶皱、扒胶条看焊点、照内饰泥沙</span></li>
+              <li><b>漆膜仪</b><span>判断原漆 / 喷漆 / 钣金 / 换件</span></li>
+              <li><b>行驶证 + 大本</b><span>生产年月、过户次数</span></li>
+              <li><b>手机</b><span>云端公里数、出险记录九宫格</span></li>
+              <li><b>钥匙 / 尖锐物</b><span>抠仪表台饰板看螺丝</span></li>
+            </ul>
+
+            <h3 class="ov-h3">📏 漆膜仪数值速查</h3>
+            <table class="std">
+              <tr><th>读数 (μm)</th><th>含义</th><th>结论</th></tr>
+              <tr><td>≈ 100</td><td>原厂原漆</td><td class="v-ok">✓ 最好</td></tr>
+              <tr><td>100 ~ 200</td><td>单纯喷漆（120/155/170）</td><td class="v-mid">△ 不影响安全</td></tr>
+              <tr><td>300 ~ 1000+</td><td>钣金 + 腻子</td><td class="v-bad">✗ 修过</td></tr>
+              <tr><td>40 ~ 60</td><td>里口原漆（无清漆层）</td><td class="v-ok">✓ 正常</td></tr>
+              <tr><td>50 ~ 70</td><td>疑似换件</td><td class="v-mid">△ 结合螺丝判断</td></tr>
+              <tr><td>—</td><td>塑料件 / 保险杠</td><td class="v-mid">△ 测不出，别打</td></tr>
+            </table>
+
+            <h3 class="ov-h3">💸 收车后整备成本参考</h3>
+            <table class="std">
+              <tr><th>项目</th><th>费用</th></tr>
+              <tr><td>气门室盖胶条（渗油）</td><td>约 100 元</td></tr>
+              <tr><td>全新国产胎 ×4</td><td>约 1000 元</td></tr>
+              <tr><td>九成新二手胎</td><td>约 100 元/条</td></tr>
+              <tr><td>座椅重新包覆</td><td>约 700 元</td></tr>
+              <tr><td>顶棚包覆</td><td>约 300~400 元</td></tr>
+              <tr><td>发动机大修</td><td>可能吃掉全部性价比</td></tr>
+            </table>
+          </div>
+
+          <div class="ov-col">
+            <h3 class="ov-h3">🧭 全流程 <span id="ovCount">32</span> 项 · 勾选进度</h3>
+            <div class="ov-list" id="ovList"></div>
+          </div>
+        </div>
+
+        <footer class="ov-foot">
+          <p><b>决策原则：</b>买这种便宜车，图的就是性价比。买回去再花一大把钱，占了车价的 20%~30%，就体现不出买二手车的优越性了。两台车摆在一起，<b>选"有小换件但外观内饰漆面都好、轮胎也好"的那辆</b>。</p>
+          <p><b>兜底：</b>全套自检后仍不放心，就再下一个第三方检测——花小钱买确定性。</p>
+        </footer>
+      </div>
+    </section>
+
+    <!-- 底部导航 -->
+    <nav class="navbar" id="navbar">
+      <button class="nbtn ghost" id="btnPrev" type="button">← 上一步</button>
+      <div class="nb-mid" id="nbPhase">阶段</div>
+      <button class="nbtn primary" id="btnNext" type="button">下一步 →</button>
+    </nav>
+
+  </main>
+</div>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" id="lbClose" type="button" aria-label="关闭">✕</button>
+  <div class="lb-inner" id="lbInner"></div>
+</div>
+
+<script src="js/data.js?v=20261204b"></script>
+<script src="js/photos.js?v=20261204b"></script>
+<script src="js/car3d.js?v=20261204b"></script>
+<script src="js/app.js?v=20261204b"></script>
+</body>
+</html>

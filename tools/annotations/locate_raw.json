@@ -1,0 +1,3108 @@
+[
+ {
+  "step": "prep",
+  "num": 1,
+  "file": "raw_01_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.804,\"cy\":0.547,\"r\":0.196,\"box\":[0.608,0.398,1.0,0.695],\"what\":\"右侧停放的白色大众POLO轿车\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.804,
+   "cy": 0.547,
+   "r": 0.196,
+   "box": [
+    0.608,
+    0.398,
+    1,
+    0.695
+   ],
+   "what": "右侧停放的白色大众POLO轿车"
+  }
+ },
+ {
+  "step": "prep",
+  "num": 1,
+  "file": "raw_01_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.788,\"cy\":0.544,\"r\":0.213,\"box\":[0.575,0.392,1.0,0.695],\"what\":\"男子右后方的白色大众POLO轿车\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.788,
+   "cy": 0.544,
+   "r": 0.213,
+   "box": [
+    0.575,
+    0.392,
+    1,
+    0.695
+   ],
+   "what": "男子右后方的白色大众POLO轿车"
+  }
+ },
+ {
+  "step": "rail",
+  "num": 2,
+  "file": "raw_02_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.36,\"cy\":0.61,\"r\":0.2,\"box\":[0.15,0.44,0.58,0.78],\"what\":\"机舱深处的车身前纵梁金属梁体\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.36,
+   "cy": 0.61,
+   "r": 0.2,
+   "box": [
+    0.15,
+    0.44,
+    0.58,
+    0.78
+   ],
+   "what": "机舱深处的车身前纵梁金属梁体"
+  }
+ },
+ {
+  "step": "rail",
+  "num": 2,
+  "file": "raw_02_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"画面严重运动模糊失焦，无法辨识纵梁结构\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "画面严重运动模糊失焦，无法辨识纵梁结构"
+  }
+ },
+ {
+  "step": "gauge",
+  "num": 3,
+  "file": "raw_03_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.45,\"cy\":0.15,\"r\":0.08,\"box\":[0.35,0.09,0.55,0.21],\"what\":\"手持漆膜仪机身握持凹槽处\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.45,
+   "cy": 0.15,
+   "r": 0.08,
+   "box": [
+    0.35,
+    0.09,
+    0.55,
+    0.21
+   ],
+   "what": "手持漆膜仪机身握持凹槽处"
+  }
+ },
+ {
+  "step": "gauge",
+  "num": 3,
+  "file": "raw_03_b.jpg",
+  "ok": true,
+  "raw": "{\"found\":true,\"cx\":0.42,\"cy\":0.455,\"r\":0.078,\"box\":[0.35,0.38,0.49,0.53],\"what\":\"漆膜仪机身上的握持凹槽\"}",
+  "data": {
+   "found": true,
+   "cx": 0.42,
+   "cy": 0.455,
+   "r": 0.078,
+   "box": [
+    0.35,
+    0.38,
+    0.49,
+    0.53
+   ],
+   "what": "漆膜仪机身上的握持凹槽"
+  }
+ },
+ {
+  "step": "a-pillar",
+  "num": 4,
+  "file": "raw_04_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.34,\"cy\":0.51,\"r\":0.34,\"box\":[0.03,0.2,0.65,0.82],\"what\":\"检测人员用漆膜仪检测汽车A柱\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.34,
+   "cy": 0.51,
+   "r": 0.34,
+   "box": [
+    0.03,
+    0.2,
+    0.65,
+    0.82
+   ],
+   "what": "检测人员用漆膜仪检测汽车A柱"
+  }
+ },
+ {
+  "step": "a-pillar",
+  "num": 4,
+  "file": "raw_04_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0,\"cy\":0,\"r\":0,\"box\":[0,0,0,0],\"what\":\"拍摄车身侧面及上边梁，未露出前挡风与A柱\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0,
+   "cy": 0,
+   "r": 0,
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "what": "拍摄车身侧面及上边梁，未露出前挡风与A柱"
+  }
+ },
+ {
+  "step": "b-pillar",
+  "num": 5,
+  "file": "raw_05_a.jpg",
+  "ok": true,
+  "raw": "{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子正准备拉开车门，门框B柱未露\"}",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子正准备拉开车门，门框B柱未露"
+  }
+ },
+ {
+  "step": "b-pillar",
+  "num": 5,
+  "file": "raw_05_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.24,\"cy\":0.62,\"r\":0.26,\"box\":[0.05,0.25,0.42,0.98],\"what\":\"打开主驾车门后的B柱及门框内侧\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.24,
+   "cy": 0.62,
+   "r": 0.26,
+   "box": [
+    0.05,
+    0.25,
+    0.42,
+    0.98
+   ],
+   "what": "打开主驾车门后的B柱及门框内侧"
+  }
+ },
+ {
+  "step": "c-pillar",
+  "num": 6,
+  "file": "raw_06_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.17,\"cy\":0.44,\"r\":0.13,\"box\":[0.0,0.34,0.34,0.54],\"what\":\"左侧车辆后侧车窗旁的C柱区域\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.17,
+   "cy": 0.44,
+   "r": 0.13,
+   "box": [
+    0,
+    0.34,
+    0.34,
+    0.54
+   ],
+   "what": "左侧车辆后侧车窗旁的C柱区域"
+  }
+ },
+ {
+  "step": "c-pillar",
+  "num": 6,
+  "file": "raw_06_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.26,\"cy\":0.65,\"r\":0.17,\"box\":[0.12,0.52,0.42,0.79],\"what\":\"后车门玻璃与三角窗之间的窗框立柱\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.26,
+   "cy": 0.65,
+   "r": 0.17,
+   "box": [
+    0.12,
+    0.52,
+    0.42,
+    0.79
+   ],
+   "what": "后车门玻璃与三角窗之间的窗框立柱"
+  }
+ },
+ {
+  "step": "quarter",
+  "num": 7,
+  "file": "raw_07_a.jpg",
+  "ok": true,
+  "raw": "{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子手持测厚仪测车尾，未见扒胶条流水槽\"}",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子手持测厚仪测车尾，未见扒胶条流水槽"
+  }
+ },
+ {
+  "step": "quarter",
+  "num": 7,
+  "file": "raw_07_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0,\"cy\":0,\"r\":0,\"box\":[0,0,0,0],\"what\":\"男子手持手电在车尾旁讲解后叶子板切割\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0,
+   "cy": 0,
+   "r": 0,
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "what": "男子手持手电在车尾旁讲解后叶子板切割"
+  }
+ },
+ {
+  "step": "quarter",
+  "num": 7,
+  "file": "alt/alt_07_300.jpg",
+  "ok": true,
+  "raw": "{\"found\":false,\"cx\":0,\"cy\":0,\"r\":0,\"box\":[0,0,0,0],\"what\":\"检测人员手持测厚仪准备检测车漆，未露流水槽\"}",
+  "data": {
+   "found": false,
+   "cx": 0,
+   "cy": 0,
+   "r": 0,
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "what": "检测人员手持测厚仪准备检测车漆，未露流水槽"
+  }
+ },
+ {
+  "step": "quarter",
+  "num": 7,
+  "file": "alt/alt_07_336.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.54,\"cy\":0.38,\"r\":0.3,\"box\":[0.22,0.08,0.86,0.68],\"what\":\"后备箱侧边缘后叶子板流水槽区域\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.54,
+   "cy": 0.38,
+   "r": 0.3,
+   "box": [
+    0.22,
+    0.08,
+    0.86,
+    0.68
+   ],
+   "what": "后备箱侧边缘后叶子板流水槽区域"
+  }
+ },
+ {
+  "step": "quarter",
+  "num": 7,
+  "file": "alt/alt_07_390.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.52,\"cy\":0.56,\"r\":0.09,\"box\":[0.47,0.48,0.58,0.64],\"what\":\"手指指向扒开胶条后的门框边缘切割接缝\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.52,
+   "cy": 0.56,
+   "r": 0.09,
+   "box": [
+    0.47,
+    0.48,
+    0.58,
+    0.64
+   ],
+   "what": "手指指向扒开胶条后的门框边缘切割接缝"
+  }
+ },
+ {
+  "step": "airbag-belt",
+  "num": 8,
+  "file": "raw_08_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"手拉扯黑色汽车安全带未见生产日期标签\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "手拉扯黑色汽车安全带未见生产日期标签"
+  }
+ },
+ {
+  "step": "airbag-belt",
+  "num": 8,
+  "file": "raw_08_b.jpg",
+  "ok": true,
+  "raw": "{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"手拉扯检查安全带织带边缘破损开裂\"}",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "手拉扯检查安全带织带边缘破损开裂"
+  }
+ },
+ {
+  "step": "airbag-belt",
+  "num": 8,
+  "file": "alt/alt_08_435.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"打开的车门及主驾驶室内全景，未见安全带标签\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "打开的车门及主驾驶室内全景，未见安全带标签"
+  }
+ },
+ {
+  "step": "airbag-belt",
+  "num": 8,
+  "file": "alt/alt_08_450.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"车门框下方的车辆出厂铭牌，非安全带标签\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "车门框下方的车辆出厂铭牌，非安全带标签"
+  }
+ },
+ {
+  "step": "flood",
+  "num": 10,
+  "file": "raw_10_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子站在车外准备开车门，尚未展示内饰\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子站在车外准备开车门，尚未展示内饰"
+  }
+ },
+ {
+  "step": "flood",
+  "num": 10,
+  "file": "raw_10_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"检测人员站在车门旁手持仪器，未抠开饰板\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "检测人员站在车门旁手持仪器，未抠开饰板"
+  }
+ },
+ {
+  "step": "flood",
+  "num": 10,
+  "file": "alt/alt_10_790.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.51,\"cy\":0.67,\"r\":0.08,\"box\":[0.44,0.62,0.58,0.72],\"what\":\"抠开门槛饰板缝隙露出的泥沙痕迹\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.51,
+   "cy": 0.67,
+   "r": 0.08,
+   "box": [
+    0.44,
+    0.62,
+    0.58,
+    0.72
+   ],
+   "what": "抠开门槛饰板缝隙露出的泥沙痕迹"
+  }
+ },
+ {
+  "step": "flood",
+  "num": 10,
+  "file": "alt/alt_10_806.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子手拿检测仪站在车旁准备验车\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子手拿检测仪站在车旁准备验车"
+  }
+ },
+ {
+  "step": "flood",
+  "num": 10,
+  "file": "alt/alt_10_822.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子站在打开机舱盖的车旁，未展示内饰饰板泥沙\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子站在打开机舱盖的车旁，未展示内饰饰板泥沙"
+  }
+ },
+ {
+  "step": "bodypaint",
+  "num": 11,
+  "file": "raw_11_a.jpg",
+  "ok": true,
+  "raw": "{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"手持漆膜仪悬空未接触白色车身\"}",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "手持漆膜仪悬空未接触白色车身"
+  }
+ },
+ {
+  "step": "bodypaint",
+  "num": 11,
+  "file": "raw_11_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"手持漆膜仪悬空未接触车身，尚未贴在漆面上\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "手持漆膜仪悬空未接触车身，尚未贴在漆面上"
+  }
+ },
+ {
+  "step": "fender",
+  "num": 13,
+  "file": "raw_13_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.755,\"cy\":0.536,\"r\":0.045,\"box\":[0.706,0.507,0.803,0.564],\"what\":\"手指指向的前叶子板固定螺栓\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.755,
+   "cy": 0.536,
+   "r": 0.045,
+   "box": [
+    0.706,
+    0.507,
+    0.803,
+    0.564
+   ],
+   "what": "手指指向的前叶子板固定螺栓"
+  }
+ },
+ {
+  "step": "fender",
+  "num": 13,
+  "file": "raw_13_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.32,\"cy\":0.457,\"r\":0.035,\"box\":[0.274,0.434,0.366,0.48],\"what\":\"前叶子板上的原漆固定螺丝\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.32,
+   "cy": 0.457,
+   "r": 0.035,
+   "box": [
+    0.274,
+    0.434,
+    0.366,
+    0.48
+   ],
+   "what": "前叶子板上的原漆固定螺丝"
+  }
+ },
+ {
+  "step": "headlight",
+  "num": 14,
+  "file": "raw_14_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"打开发动机舱的大众汽车前部中远景\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "打开发动机舱的大众汽车前部中远景"
+  }
+ },
+ {
+  "step": "headlight",
+  "num": 14,
+  "file": "raw_14_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"汽车打开机舱的全景画面，未见大灯玻璃及生产日期\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "汽车打开机舱的全景画面，未见大灯玻璃及生产日期"
+  }
+ },
+ {
+  "step": "radframe",
+  "num": 15,
+  "file": "raw_15_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.26,\"cy\":0.89,\"r\":0.23,\"box\":[0.0,0.74,0.58,1.0],\"what\":\"机舱最前端的水箱框架及前部横梁结构\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.26,
+   "cy": 0.89,
+   "r": 0.23,
+   "box": [
+    0,
+    0.74,
+    0.58,
+    1
+   ],
+   "what": "机舱最前端的水箱框架及前部横梁结构"
+  }
+ },
+ {
+  "step": "radframe",
+  "num": 15,
+  "file": "raw_15_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"手持漆膜仪的人物站姿与车头一角\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "手持漆膜仪的人物站姿与车头一角"
+  }
+ },
+ {
+  "step": "radframe",
+  "num": 15,
+  "file": "alt/alt_15_595.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.26,\"cy\":0.65,\"r\":0.33,\"box\":[0.0,0.32,0.64,0.98],\"what\":\"机舱最前端带螺丝的水箱框架横梁\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.26,
+   "cy": 0.65,
+   "r": 0.33,
+   "box": [
+    0,
+    0.32,
+    0.64,
+    0.98
+   ],
+   "what": "机舱最前端带螺丝的水箱框架横梁"
+  }
+ },
+ {
+  "step": "radframe",
+  "num": 15,
+  "file": "alt/alt_15_606.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.32,\"cy\":0.82,\"r\":0.22,\"box\":[0.0,0.63,0.65,1.0],\"what\":\"左下角露出机舱前方的水箱框架横梁\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.32,
+   "cy": 0.82,
+   "r": 0.22,
+   "box": [
+    0,
+    0.63,
+    0.65,
+    1
+   ],
+   "what": "左下角露出机舱前方的水箱框架横梁"
+  }
+ },
+ {
+  "step": "door",
+  "num": 16,
+  "file": "raw_16_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子手持手电筒站立，未拍到车门合页及螺丝\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子手持手电筒站立，未拍到车门合页及螺丝"
+  }
+ },
+ {
+  "step": "door",
+  "num": 16,
+  "file": "raw_16_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0,\"cy\":0,\"r\":0,\"box\":[0,0,0,0],\"what\":\"男子站在车旁准备拉开车门，未拍摄合页螺丝\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0,
+   "cy": 0,
+   "r": 0,
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "what": "男子站在车旁准备拉开车门，未拍摄合页螺丝"
+  }
+ },
+ {
+  "step": "door",
+  "num": 16,
+  "file": "alt/alt_16_628.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.475,\"cy\":0.443,\"r\":0.045,\"box\":[0.439,0.415,0.511,0.471],\"what\":\"车门合页处的固定螺栓\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.475,
+   "cy": 0.443,
+   "r": 0.045,
+   "box": [
+    0.439,
+    0.415,
+    0.511,
+    0.471
+   ],
+   "what": "车门合页处的固定螺栓"
+  }
+ },
+ {
+  "step": "door",
+  "num": 16,
+  "file": "alt/alt_16_640.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"车门边缘与B柱门锁扣处，无车门合页及螺丝\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "车门边缘与B柱门锁扣处，无车门合页及螺丝"
+  }
+ },
+ {
+  "step": "door",
+  "num": 16,
+  "file": "alt/alt_16_652.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子手持手电筒站在汽车车尾旁检查车辆\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子手持手电筒站在汽车车尾旁检查车辆"
+  }
+ },
+ {
+  "step": "trunk",
+  "num": 17,
+  "file": "raw_17_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0.49,\"cy\":0.52,\"r\":0.45,\"box\":[0.0,0.15,0.85,0.95],\"what\":\"男子站在车尾准备打开后备箱，后备箱尚未开启\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0.49,
+   "cy": 0.52,
+   "r": 0.45,
+   "box": [
+    0,
+    0.15,
+    0.85,
+    0.95
+   ],
+   "what": "男子站在车尾准备打开后备箱，后备箱尚未开启"
+  }
+ },
+ {
+  "step": "trunk",
+  "num": 17,
+  "file": "raw_17_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.16,\"cy\":0.68,\"r\":0.22,\"box\":[0.0,0.46,0.36,0.9],\"what\":\"汽车后备箱开口边缘及尾灯侧流水槽\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.16,
+   "cy": 0.68,
+   "r": 0.22,
+   "box": [
+    0,
+    0.46,
+    0.36,
+    0.9
+   ],
+   "what": "汽车后备箱开口边缘及尾灯侧流水槽"
+  }
+ },
+ {
+  "step": "warmup",
+  "num": 18,
+  "file": "raw_18_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子手拿漆膜仪与手电筒站在车旁\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子手拿漆膜仪与手电筒站在车旁"
+  }
+ },
+ {
+  "step": "warmup",
+  "num": 18,
+  "file": "raw_18_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"人在车旁准备上车，画面未展示车内仪表盘\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "人在车旁准备上车，画面未展示车内仪表盘"
+  }
+ },
+ {
+  "step": "warmup",
+  "num": 18,
+  "file": "alt/alt_18_800.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子站在车旁手持检测仪讲解，无仪表盘\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子站在车旁手持检测仪讲解，无仪表盘"
+  }
+ },
+ {
+  "step": "warmup",
+  "num": 18,
+  "file": "alt/alt_18_812.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子坐在汽车驾驶座内拿手机，未拍到仪表盘\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子坐在汽车驾驶座内拿手机，未拍到仪表盘"
+  }
+ },
+ {
+  "step": "oil-leak",
+  "num": 19,
+  "file": "raw_19_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"积灰干燥无明显油污的大众发动机舱\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "积灰干燥无明显油污的大众发动机舱"
+  }
+ },
+ {
+  "step": "oil-leak",
+  "num": 19,
+  "file": "raw_19_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"汽车发动机舱内部布满干燥灰尘无油渍湿痕\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "汽车发动机舱内部布满干燥灰尘无油渍湿痕"
+  }
+ },
+ {
+  "step": "knock",
+  "num": 20,
+  "file": "raw_20_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.46,\"cy\":0.66,\"r\":0.24,\"box\":[0.05,0.49,0.82,0.84],\"what\":\"大众16V发动机气门室盖与缸盖本体\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.46,
+   "cy": 0.66,
+   "r": 0.24,
+   "box": [
+    0.05,
+    0.49,
+    0.82,
+    0.84
+   ],
+   "what": "大众16V发动机气门室盖与缸盖本体"
+  }
+ },
+ {
+  "step": "knock",
+  "num": 20,
+  "file": "raw_20_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.14,\"cy\":0.91,\"r\":0.14,\"box\":[0.0,0.81,0.31,1.0],\"what\":\"机舱左下角露出的发动机本体金属部件\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.14,
+   "cy": 0.91,
+   "r": 0.14,
+   "box": [
+    0,
+    0.81,
+    0.31,
+    1
+   ],
+   "what": "机舱左下角露出的发动机本体金属部件"
+  }
+ },
+ {
+  "step": "burn-oil",
+  "num": 21,
+  "file": "raw_21_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0,\"cy\":0,\"r\":0,\"box\":[0,0,0,0],\"what\":\"男子在车头检查发动机舱，未见排气管\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0,
+   "cy": 0,
+   "r": 0,
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "what": "男子在车头检查发动机舱，未见排气管"
+  }
+ },
+ {
+  "step": "burn-oil",
+  "num": 21,
+  "file": "raw_21_b.jpg",
+  "ok": true,
+  "raw": "{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子站在打开发动机盖的车头旁讲解\"}",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子站在打开发动机盖的车头旁讲解"
+  }
+ },
+ {
+  "step": "gearbox",
+  "num": 22,
+  "file": "raw_22_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"汽车尾部车牌及地面散落的衣物垃圾\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "汽车尾部车牌及地面散落的衣物垃圾"
+  }
+ },
+ {
+  "step": "gearbox",
+  "num": 22,
+  "file": "raw_22_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"汽车尾部及地面杂物垃圾，并非车内中控台\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "汽车尾部及地面杂物垃圾，并非车内中控台"
+  }
+ },
+ {
+  "step": "testdrive",
+  "num": 23,
+  "file": "raw_23_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"画面展示的是手握车内换挡杆特写\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "画面展示的是手握车内换挡杆特写"
+  }
+ },
+ {
+  "step": "testdrive",
+  "num": 23,
+  "file": "raw_23_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"驾驶员右手握着汽车换挡杆进行挂挡操作\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "驾驶员右手握着汽车换挡杆进行挂挡操作"
+  }
+ },
+ {
+  "step": "paint",
+  "num": 24,
+  "file": "raw_24_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"主持人出镜解说，未展示车身漆面划痕特写\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "主持人出镜解说，未展示车身漆面划痕特写"
+  }
+ },
+ {
+  "step": "paint",
+  "num": 24,
+  "file": "raw_24_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子站立讲话，未展示车身漆面细节与划痕\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子站立讲话，未展示车身漆面细节与划痕"
+  }
+ },
+ {
+  "step": "tire",
+  "num": 25,
+  "file": "raw_25_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子站在打开引擎盖的车前讲解，无轮胎日期特写\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子站在打开引擎盖的车前讲解，无轮胎日期特写"
+  }
+ },
+ {
+  "step": "tire",
+  "num": 25,
+  "file": "raw_25_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子站在打开发动机舱的汽车前说话\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子站在打开发动机舱的汽车前说话"
+  }
+ },
+ {
+  "step": "tire",
+  "num": 25,
+  "file": "alt/alt_25_985.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子站在开着机盖的汽车旁讲话\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子站在开着机盖的汽车旁讲话"
+  }
+ },
+ {
+  "step": "tire",
+  "num": 25,
+  "file": "alt/alt_25_995.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.863,\"cy\":0.145,\"r\":0.064,\"box\":[0.785,0.115,0.941,0.175],\"what\":\"轮胎侧壁上的四位生产日期码2625\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.863,
+   "cy": 0.145,
+   "r": 0.064,
+   "box": [
+    0.785,
+    0.115,
+    0.941,
+    0.175
+   ],
+   "what": "轮胎侧壁上的四位生产日期码2625"
+  }
+ },
+ {
+  "step": "tire",
+  "num": 25,
+  "file": "alt/alt_25_1005.jpg",
+  "ok": true,
+  "raw": "{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"大众汽车轮胎及轮毂全貌\"}",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "大众汽车轮胎及轮毂全貌"
+  }
+ },
+ {
+  "step": "tire",
+  "num": 25,
+  "file": "alt/alt_25_1015.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子面对镜头讲解，未出现轮胎特写及日期码\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子面对镜头讲解，未出现轮胎特写及日期码"
+  }
+ },
+ {
+  "step": "seat",
+  "num": 26,
+  "file": "raw_26_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0,\"cy\":0,\"r\":0,\"box\":[0,0,0,0],\"what\":\"男子在户外车辆旁面向镜头解说\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0,
+   "cy": 0,
+   "r": 0,
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "what": "男子在户外车辆旁面向镜头解说"
+  }
+ },
+ {
+  "step": "seat",
+  "num": 26,
+  "file": "raw_26_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子指着车门窗框讲解，画面未拍到座椅\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子指着车门窗框讲解，画面未拍到座椅"
+  }
+ },
+ {
+  "step": "headliner",
+  "num": 27,
+  "file": "raw_27_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"车门打开展示的带有座套的汽车座椅\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "车门打开展示的带有座套的汽车座椅"
+  }
+ },
+ {
+  "step": "headliner",
+  "num": 27,
+  "file": "raw_27_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"白色汽车外部侧身及车窗，未拍摄车内顶棚\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "白色汽车外部侧身及车窗，未拍摄车内顶棚"
+  }
+ },
+ {
+  "step": "insurance",
+  "num": 28,
+  "file": "raw_28_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.51,\"cy\":0.54,\"r\":0.47,\"box\":[0.01,0.07,1.0,1.0],\"what\":\"站立讲解的戴眼镜年轻男子\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.51,
+   "cy": 0.54,
+   "r": 0.47,
+   "box": [
+    0.01,
+    0.07,
+    1,
+    1
+   ],
+   "what": "站立讲解的戴眼镜年轻男子"
+  }
+ },
+ {
+  "step": "insurance",
+  "num": 28,
+  "file": "raw_28_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.51,\"cy\":0.54,\"r\":0.47,\"box\":[0.05,0.07,0.98,1.0],\"what\":\"车旁出镜讲解汽车漆面的男子\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.51,
+   "cy": 0.54,
+   "r": 0.47,
+   "box": [
+    0.05,
+    0.07,
+    0.98,
+    1
+   ],
+   "what": "车旁出镜讲解汽车漆面的男子"
+  }
+ },
+ {
+  "step": "owners",
+  "num": 29,
+  "file": "raw_29_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子在车旁说话，未展示登记证书内页\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子在车旁说话，未展示登记证书内页"
+  }
+ },
+ {
+  "step": "owners",
+  "num": 29,
+  "file": "raw_29_b.jpg",
+  "ok": true,
+  "raw": "{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"戴眼镜男子在车前说话，未展示登记证书\"}",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "戴眼镜男子在车前说话，未展示登记证书"
+  }
+ },
+ {
+  "step": "mileage",
+  "num": 30,
+  "file": "raw_30_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子站在白色汽车旁面对镜头说话\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子站在白色汽车旁面对镜头说话"
+  }
+ },
+ {
+  "step": "mileage",
+  "num": 30,
+  "file": "raw_30_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子站在白色汽车旁面对镜头说话\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子站在白色汽车旁面对镜头说话"
+  }
+ },
+ {
+  "step": "mileage",
+  "num": 30,
+  "file": "alt/alt_30_1138.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"汽车驾驶座椅侧边及调节手柄\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "汽车驾驶座椅侧边及调节手柄"
+  }
+ },
+ {
+  "step": "mileage",
+  "num": 30,
+  "file": "alt/alt_30_1148.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"车门车窗升降按键与内饰板特写\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "车门车窗升降按键与内饰板特写"
+  }
+ },
+ {
+  "step": "wear",
+  "num": 31,
+  "file": "raw_31_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"汽车原厂织物座椅侧面及手动调节手柄\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "汽车原厂织物座椅侧面及手动调节手柄"
+  }
+ },
+ {
+  "step": "wear",
+  "num": 31,
+  "file": "raw_31_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"汽车驾驶座坐垫及脚垫区域\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "汽车驾驶座坐垫及脚垫区域"
+  }
+ },
+ {
+  "step": "claims",
+  "num": 32,
+  "file": "raw_32_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.15,\"cy\":0.85,\"r\":0.15,\"box\":[0.01,0.76,0.29,0.94],\"what\":\"手机屏幕上的车况出险检测九宫格图标界面\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.15,
+   "cy": 0.85,
+   "r": 0.15,
+   "box": [
+    0.01,
+    0.76,
+    0.29,
+    0.94
+   ],
+   "what": "手机屏幕上的车况出险检测九宫格图标界面"
+  }
+ },
+ {
+  "step": "claims",
+  "num": 32,
+  "file": "raw_32_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.24,\"cy\":0.71,\"r\":0.22,\"box\":[0.0,0.56,0.48,0.86],\"what\":\"手机屏幕上的车况出险记录九宫格区域\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.24,
+   "cy": 0.71,
+   "r": 0.22,
+   "box": [
+    0,
+    0.56,
+    0.48,
+    0.86
+   ],
+   "what": "手机屏幕上的车况出险记录九宫格区域"
+  }
+ },
+ {
+  "step": "claims",
+  "num": 32,
+  "file": "alt/alt_32_1210.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子站在白色车旁说话，无手机屏幕\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子站在白色车旁说话，无手机屏幕"
+  }
+ },
+ {
+  "step": "claims",
+  "num": 32,
+  "file": "alt/alt_32_1232.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0.49,\"cy\":0.52,\"r\":0.26,\"box\":[0.22,0.36,0.76,0.68],\"what\":\"手机展示车信盟报告，检测项目全为正常蓝色\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0.49,
+   "cy": 0.52,
+   "r": 0.26,
+   "box": [
+    0.22,
+    0.36,
+    0.76,
+    0.68
+   ],
+   "what": "手机展示车信盟报告，检测项目全为正常蓝色"
+  }
+ },
+ {
+  "step": "final",
+  "num": 33,
+  "file": "raw_33_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.49,\"cy\":0.55,\"r\":0.39,\"box\":[0.11,0.44,0.88,0.67],\"what\":\"二手车验车要点文字总结内容\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.49,
+   "cy": 0.55,
+   "r": 0.39,
+   "box": [
+    0.11,
+    0.44,
+    0.88,
+    0.67
+   ],
+   "what": "二手车验车要点文字总结内容"
+  }
+ },
+ {
+  "step": "final",
+  "num": 33,
+  "file": "raw_33_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.49,\"cy\":0.55,\"r\":0.26,\"box\":[0.11,0.44,0.87,0.67],\"what\":\"画面中间的二手车检测要点总结文字\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.49,
+   "cy": 0.55,
+   "r": 0.26,
+   "box": [
+    0.11,
+    0.44,
+    0.87,
+    0.67
+   ],
+   "what": "画面中间的二手车检测要点总结文字"
+  }
+ },
+ {
+  "step": "airbag-belt",
+  "num": 8,
+  "file": "alt/alt_08_411.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0,\"cy\":0,\"r\":0,\"box\":[0,0,0,0],\"what\":\"人站在打开的车门旁，未展示安全带标签\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0,
+   "cy": 0,
+   "r": 0,
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "what": "人站在打开的车门旁，未展示安全带标签"
+  }
+ },
+ {
+  "step": "airbag-belt",
+  "num": 8,
+  "file": "alt/alt_08_416.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"手拉安全带织带未见生产日期标签\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "手拉安全带织带未见生产日期标签"
+  }
+ },
+ {
+  "step": "airbag-belt",
+  "num": 8,
+  "file": "alt/alt_08_421.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"手拉安全带织带特写，未见日期标签\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "手拉安全带织带特写，未见日期标签"
+  }
+ },
+ {
+  "step": "airbag-belt",
+  "num": 8,
+  "file": "alt/alt_08_428.jpg",
+  "ok": true,
+  "raw": "{\"found\":true,\"cx\":0.339,\"cy\":0.31,\"r\":0.13,\"box\":[0.212,0.255,0.465,0.365],\"what\":\"安全带卡扣上的生产日期刻印与指针\"}",
+  "data": {
+   "found": true,
+   "cx": 0.339,
+   "cy": 0.31,
+   "r": 0.13,
+   "box": [
+    0.212,
+    0.255,
+    0.465,
+    0.365
+   ],
+   "what": "安全带卡扣上的生产日期刻印与指针"
+  }
+ },
+ {
+  "step": "airbag-belt",
+  "num": 8,
+  "file": "alt/alt_08_434.jpg",
+  "ok": true,
+  "raw": "{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"车门打开视角下的驾驶室及中控台\"}",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "车门打开视角下的驾驶室及中控台"
+  }
+ },
+ {
+  "step": "flood",
+  "num": 10,
+  "file": "alt/alt_10_760.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"漆膜仪测量车身后部及车窗外观\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "漆膜仪测量车身后部及车窗外观"
+  }
+ },
+ {
+  "step": "flood",
+  "num": 10,
+  "file": "alt/alt_10_770.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"画面被手臂近景失焦遮挡，未展现内饰泥沙\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "画面被手臂近景失焦遮挡，未展现内饰泥沙"
+  }
+ },
+ {
+  "step": "bodypaint",
+  "num": 11,
+  "file": "alt/alt_11_500.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0,\"cy\":0,\"r\":0,\"box\":[0,0,0,0],\"what\":\"手持漆膜仪悬空未接触车身，地上有只柯基犬\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0,
+   "cy": 0,
+   "r": 0,
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "what": "手持漆膜仪悬空未接触车身，地上有只柯基犬"
+  }
+ },
+ {
+  "step": "bodypaint",
+  "num": 11,
+  "file": "alt/alt_11_506.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"what\":\"手持漆膜仪悬空展示数值，未压在车身上\"}\n```",
+  "data": {
+   "found": false,
+   "what": "手持漆膜仪悬空展示数值，未压在车身上"
+  }
+ },
+ {
+  "step": "bodypaint",
+  "num": 11,
+  "file": "alt/alt_11_512.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.36,\"cy\":0.67,\"r\":0.03,\"box\":[0.33,0.64,0.39,0.7],\"what\":\"漆膜仪探头抵住车身漆面的测量接触点\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.36,
+   "cy": 0.67,
+   "r": 0.03,
+   "box": [
+    0.33,
+    0.64,
+    0.39,
+    0.7
+   ],
+   "what": "漆膜仪探头抵住车身漆面的测量接触点"
+  }
+ },
+ {
+  "step": "headlight",
+  "num": 14,
+  "file": "alt/alt_14_577.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"中远景拍摄男子打开发动机舱检查灰色轿车\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "中远景拍摄男子打开发动机舱检查灰色轿车"
+  }
+ },
+ {
+  "step": "headlight",
+  "num": 14,
+  "file": "alt/alt_14_581.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.53,\"cy\":0.31,\"r\":0.05,\"box\":[0.47,0.28,0.59,0.34],\"what\":\"手指旁大灯支架上的生产日期刻印1141\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.53,
+   "cy": 0.31,
+   "r": 0.05,
+   "box": [
+    0.47,
+    0.28,
+    0.59,
+    0.34
+   ],
+   "what": "手指旁大灯支架上的生产日期刻印1141"
+  }
+ },
+ {
+  "step": "radframe",
+  "num": 15,
+  "file": "alt/alt_15_585.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.52,\"cy\":0.52,\"r\":0.46,\"box\":[0.0,0.167,1.0,0.988],\"what\":\"水箱框架及大灯支架横梁\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.52,
+   "cy": 0.52,
+   "r": 0.46,
+   "box": [
+    0,
+    0.167,
+    1,
+    0.988
+   ],
+   "what": "水箱框架及大灯支架横梁"
+  }
+ },
+ {
+  "step": "radframe",
+  "num": 15,
+  "file": "alt/alt_15_592.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.25,\"cy\":0.7,\"r\":0.3,\"box\":[0.0,0.34,0.58,1.0],\"what\":\"男子手指的汽车前部水箱框架\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.25,
+   "cy": 0.7,
+   "r": 0.3,
+   "box": [
+    0,
+    0.34,
+    0.58,
+    1
+   ],
+   "what": "男子手指的汽车前部水箱框架"
+  }
+ },
+ {
+  "step": "door",
+  "num": 16,
+  "file": "alt/alt_16_624.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"手臂遮挡车门缝隙，未拍到合页及螺丝\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "手臂遮挡车门缝隙，未拍到合页及螺丝"
+  }
+ },
+ {
+  "step": "door",
+  "num": 16,
+  "file": "alt/alt_16_634.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.53,\"cy\":0.5,\"r\":0.04,\"box\":[0.49,0.47,0.56,0.54],\"what\":\"手指指向的车门合页固定螺丝\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.53,
+   "cy": 0.5,
+   "r": 0.04,
+   "box": [
+    0.49,
+    0.47,
+    0.56,
+    0.54
+   ],
+   "what": "手指指向的车门合页固定螺丝"
+  }
+ },
+ {
+  "step": "trunk",
+  "num": 17,
+  "file": "alt/alt_17_668.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.54,\"cy\":0.33,\"r\":0.22,\"box\":[0.18,0.22,0.80,0.48],\"what\":\"打开尾门顶部的合页螺丝与流水槽区域\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.54,
+   "cy": 0.33,
+   "r": 0.22,
+   "box": [
+    0.18,
+    0.22,
+    0.8,
+    0.48
+   ],
+   "what": "打开尾门顶部的合页螺丝与流水槽区域"
+  }
+ },
+ {
+  "step": "trunk",
+  "num": 17,
+  "file": "alt/alt_17_676.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0,\"cy\":0,\"r\":0,\"box\":[0,0,0,0],\"what\":\"掀开后备箱备胎槽盖板，未展示流水槽及合页螺丝\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0,
+   "cy": 0,
+   "r": 0,
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "what": "掀开后备箱备胎槽盖板，未展示流水槽及合页螺丝"
+  }
+ },
+ {
+  "step": "warmup",
+  "num": 18,
+  "file": "alt/alt_18_803.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子站在车旁手持漆膜仪讲解，未展示仪表盘\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子站在车旁手持漆膜仪讲解，未展示仪表盘"
+  }
+ },
+ {
+  "step": "warmup",
+  "num": 18,
+  "file": "alt/alt_18_798.jpg",
+  "ok": true,
+  "raw": "{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子站在室外车旁讲解，未展示车内仪表盘\"}",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子站在室外车旁讲解，未展示车内仪表盘"
+  }
+ },
+ {
+  "step": "warmup",
+  "num": 18,
+  "file": "alt/alt_18_802.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子站在车旁手持检测仪讲话，未拍到仪表盘\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子站在车旁手持检测仪讲话，未拍到仪表盘"
+  }
+ },
+ {
+  "step": "warmup",
+  "num": 18,
+  "file": "alt/alt_18_806.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子手持漆膜仪站在灰色轿车旁准备验车\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子手持漆膜仪站在灰色轿车旁准备验车"
+  }
+ },
+ {
+  "step": "oil-leak",
+  "num": 19,
+  "file": "alt/alt_19_810.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"年轻男子站在银灰色轿车旁正准备打开车门\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "年轻男子站在银灰色轿车旁正准备打开车门"
+  }
+ },
+ {
+  "step": "oil-leak",
+  "num": 19,
+  "file": "alt/alt_19_814.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"画面模糊，展示车窗及车内坐着的人，无发动机舱\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "画面模糊，展示车窗及车内坐着的人，无发动机舱"
+  }
+ },
+ {
+  "step": "knock",
+  "num": 20,
+  "file": "alt/alt_20_833.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.49,\"cy\":0.6,\"r\":0.28,\"box\":[0.08,0.35,0.9,0.85],\"what\":\"发动机舱内的大众16V发动机缸盖与本体\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.49,
+   "cy": 0.6,
+   "r": 0.28,
+   "box": [
+    0.08,
+    0.35,
+    0.9,
+    0.85
+   ],
+   "what": "发动机舱内的大众16V发动机缸盖与本体"
+  }
+ },
+ {
+  "step": "burn-oil",
+  "num": 21,
+  "file": "alt/alt_21_845.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子站在打开的汽车发动机舱前讲解\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子站在打开的汽车发动机舱前讲解"
+  }
+ },
+ {
+  "step": "burn-oil",
+  "num": 21,
+  "file": "alt/alt_21_843.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0,\"cy\":0,\"r\":0,\"box\":[0,0,0,0],\"what\":\"男子在车头检查打开发动机舱，无排气管\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0,
+   "cy": 0,
+   "r": 0,
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "what": "男子在车头检查打开发动机舱，无排气管"
+  }
+ },
+ {
+  "step": "burn-oil",
+  "num": 21,
+  "file": "alt/alt_21_848.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子站在打开引擎盖的汽车前检查发动机舱\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子站在打开引擎盖的汽车前检查发动机舱"
+  }
+ },
+ {
+  "step": "burn-oil",
+  "num": 21,
+  "file": "alt/alt_21_853.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子在车头检查发动机舱\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子在车头检查发动机舱"
+  }
+ },
+ {
+  "step": "testdrive",
+  "num": 23,
+  "file": "alt/alt_23_906.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.53,\"cy\":0.18,\"r\":0.2,\"box\":[0.34,0.0,0.72,0.36],\"what\":\"车内方向盘与驾驶席视角\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.53,
+   "cy": 0.18,
+   "r": 0.2,
+   "box": [
+    0.34,
+    0,
+    0.72,
+    0.36
+   ],
+   "what": "车内方向盘与驾驶席视角"
+  }
+ },
+ {
+  "step": "testdrive",
+  "num": 23,
+  "file": "alt/alt_23_903.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.81,\"cy\":0.37,\"r\":0.18,\"box\":[0.62,0.2,0.99,0.54],\"what\":\"试车人员手握汽车方向盘\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.81,
+   "cy": 0.37,
+   "r": 0.18,
+   "box": [
+    0.62,
+    0.2,
+    0.99,
+    0.54
+   ],
+   "what": "试车人员手握汽车方向盘"
+  }
+ },
+ {
+  "step": "testdrive",
+  "num": 23,
+  "file": "alt/alt_23_907.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"车内手握挡把测试P、N、R换挡\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "车内手握挡把测试P、N、R换挡"
+  }
+ },
+ {
+  "step": "testdrive",
+  "num": 23,
+  "file": "alt/alt_23_911.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"手握挡位杆演示换挡操作，无方向盘或路面\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "手握挡位杆演示换挡操作，无方向盘或路面"
+  }
+ },
+ {
+  "step": "paint",
+  "num": 24,
+  "file": "alt/alt_24_963.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"讲解人出镜讲解换挡流畅，未展示车身漆面细节\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "讲解人出镜讲解换挡流畅，未展示车身漆面细节"
+  }
+ },
+ {
+  "step": "paint",
+  "num": 24,
+  "file": "alt/alt_24_968.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.534,\"cy\":0.574,\"r\":0.446,\"box\":[0.187,0.147,0.881,1.0],\"what\":\"镜头前出镜讲解的二手车主播\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.534,
+   "cy": 0.574,
+   "r": 0.446,
+   "box": [
+    0.187,
+    0.147,
+    0.881,
+    1
+   ],
+   "what": "镜头前出镜讲解的二手车主播"
+  }
+ },
+ {
+  "step": "paint",
+  "num": 24,
+  "file": "alt/alt_24_972.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0.528,\"cy\":0.522,\"r\":0.443,\"box\":[0.144,0.211,0.903,0.985],\"what\":\"讲解人站在开盖汽车前进行车况总结\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0.528,
+   "cy": 0.522,
+   "r": 0.443,
+   "box": [
+    0.144,
+    0.211,
+    0.903,
+    0.985
+   ],
+   "what": "讲解人站在开盖汽车前进行车况总结"
+  }
+ },
+ {
+  "step": "seat",
+  "num": 26,
+  "file": "alt/alt_26_1027.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0.589,\"cy\":0.301,\"r\":0.222,\"box\":[0.126,0.101,0.97,0.998],\"what\":\"男子站在车外讲话，未展示车内座椅\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0.589,
+   "cy": 0.301,
+   "r": 0.222,
+   "box": [
+    0.126,
+    0.101,
+    0.97,
+    0.998
+   ],
+   "what": "男子站在车外讲话，未展示车内座椅"
+  }
+ },
+ {
+  "step": "seat",
+  "num": 26,
+  "file": "alt/alt_26_1032.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.51,\"cy\":0.55,\"r\":0.22,\"box\":[0.15,0.46,0.86,0.65],\"what\":\"掀开坐垫露出的驾驶座座椅布面\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.51,
+   "cy": 0.55,
+   "r": 0.22,
+   "box": [
+    0.15,
+    0.46,
+    0.86,
+    0.65
+   ],
+   "what": "掀开坐垫露出的驾驶座座椅布面"
+  }
+ },
+ {
+  "step": "seat",
+  "num": 26,
+  "file": "alt/alt_26_1036.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.43,\"cy\":0.6,\"r\":0.22,\"box\":[0.03,0.54,0.83,0.66],\"what\":\"掀开坐垫露出的驾驶座椅侧边布面\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.43,
+   "cy": 0.6,
+   "r": 0.22,
+   "box": [
+    0.03,
+    0.54,
+    0.83,
+    0.66
+   ],
+   "what": "掀开坐垫露出的驾驶座椅侧边布面"
+  }
+ },
+ {
+  "step": "gearbox",
+  "num": 22,
+  "file": "raw_23_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.62,\"cy\":0.48,\"r\":0.09,\"box\":[0.54,0.4,0.7,0.56],\"what\":\"车内被手握持的挡把球头\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.62,
+   "cy": 0.48,
+   "r": 0.09,
+   "box": [
+    0.54,
+    0.4,
+    0.7,
+    0.56
+   ],
+   "what": "车内被手握持的挡把球头"
+  }
+ },
+ {
+  "step": "gearbox",
+  "num": 22,
+  "file": "raw_23_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.55,\"cy\":0.62,\"r\":0.2,\"box\":[0.33,0.43,0.76,0.81],\"what\":\"车内驾驶员手握挡把换挡\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.55,
+   "cy": 0.62,
+   "r": 0.2,
+   "box": [
+    0.33,
+    0.43,
+    0.76,
+    0.81
+   ],
+   "what": "车内驾驶员手握挡把换挡"
+  }
+ },
+ {
+  "step": "seat",
+  "num": 26,
+  "file": "alt/alt_26_1012.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"画面为大众汽车车轮与轮胎检查，无座椅\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "画面为大众汽车车轮与轮胎检查，无座椅"
+  }
+ },
+ {
+  "step": "seat",
+  "num": 26,
+  "file": "alt/alt_26_1017.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子站在车外讲解轮胎，未展示驾驶座椅\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子站在车外讲解轮胎，未展示驾驶座椅"
+  }
+ },
+ {
+  "step": "seat",
+  "num": 26,
+  "file": "alt/alt_26_1021.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0.5,\"cy\":0.5,\"r\":0.1,\"box\":[0.4,0.4,0.6,0.6],\"what\":\"男子站在两车之间面对镜头，画面未拍到车内座椅\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0.5,
+   "cy": 0.5,
+   "r": 0.1,
+   "box": [
+    0.4,
+    0.4,
+    0.6,
+    0.6
+   ],
+   "what": "男子站在两车之间面对镜头，画面未拍到车内座椅"
+  }
+ },
+ {
+  "step": "headliner",
+  "num": 27,
+  "file": "alt/alt_27_1029.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0.5,\"cy\":0.5,\"r\":0.5,\"box\":[0,0,1,1],\"what\":\"男子站在车旁准备介绍内饰\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0.5,
+   "cy": 0.5,
+   "r": 0.5,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "what": "男子站在车旁准备介绍内饰"
+  }
+ },
+ {
+  "step": "headliner",
+  "num": 27,
+  "file": "alt/alt_27_1032.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"画面展示掀开座椅垫检查原车座椅成色，未拍到车顶棚\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "画面展示掀开座椅垫检查原车座椅成色，未拍到车顶棚"
+  }
+ },
+ {
+  "step": "headliner",
+  "num": 27,
+  "file": "alt/alt_27_1035.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"画面拍的是掀开检查汽车座椅坐垫，未拍到车顶棚\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "画面拍的是掀开检查汽车座椅坐垫，未拍到车顶棚"
+  }
+ },
+ {
+  "step": "headliner",
+  "num": 27,
+  "file": "alt/alt_27_1040.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子站在车旁拉开后门展示车内座椅\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子站在车旁拉开后门展示车内座椅"
+  }
+ },
+ {
+  "step": "owners",
+  "num": 29,
+  "file": "alt/alt_29_1084.jpg",
+  "ok": true,
+  "raw": "{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子站在白色汽车旁对着镜头讲话，未出现登记证书\"}",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子站在白色汽车旁对着镜头讲话，未出现登记证书"
+  }
+ },
+ {
+  "step": "owners",
+  "num": 29,
+  "file": "alt/alt_29_1088.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"穿棕色外套戴眼镜男子在车旁讲话\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "穿棕色外套戴眼镜男子在车旁讲话"
+  }
+ },
+ {
+  "step": "owners",
+  "num": 29,
+  "file": "alt/alt_29_1092.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子在车前解说二手车，画面中未展示大本\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子在车前解说二手车，画面中未展示大本"
+  }
+ },
+ {
+  "step": "mileage",
+  "num": 30,
+  "file": "alt/alt_30_1115.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"年轻男子戴眼镜穿夹克对着镜头解说，未展示手机\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "年轻男子戴眼镜穿夹克对着镜头解说，未展示手机"
+  }
+ },
+ {
+  "step": "mileage",
+  "num": 30,
+  "file": "alt/alt_30_1118.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0,\"cy\":0,\"r\":0,\"box\":[0,0,0,0],\"what\":\"戴眼镜男子在白车旁说话，未见手机屏幕\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0,
+   "cy": 0,
+   "r": 0,
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "what": "戴眼镜男子在白车旁说话，未见手机屏幕"
+  }
+ },
+ {
+  "step": "mileage",
+  "num": 30,
+  "file": "alt/alt_30_1122.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子站在白色汽车旁面对镜头讲解，无手机屏幕\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子站在白色汽车旁面对镜头讲解，无手机屏幕"
+  }
+ },
+ {
+  "step": "mileage",
+  "num": 30,
+  "file": "alt/alt_30_1126.jpg",
+  "ok": true,
+  "raw": "{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子站在车旁说话，未见手机屏幕\"}",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子站在车旁说话，未见手机屏幕"
+  }
+ },
+ {
+  "step": "warmup",
+  "num": 18,
+  "file": "alt/alt_18_788.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0,\"cy\":0,\"r\":0,\"box\":[0,0,0,0],\"what\":\"男子俯身拉动车内下方的引擎盖释放扳手\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0,
+   "cy": 0,
+   "r": 0,
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "what": "男子俯身拉动车内下方的引擎盖释放扳手"
+  }
+ },
+ {
+  "step": "warmup",
+  "num": 18,
+  "file": "alt/alt_18_792.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子弯腰掀开汽车脚垫检查车门门槛\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子弯腰掀开汽车脚垫检查车门门槛"
+  }
+ },
+ {
+  "step": "warmup",
+  "num": 18,
+  "file": "alt/alt_18_816.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"打开的汽车发动机舱，未拍到车内仪表盘\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "打开的汽车发动机舱，未拍到车内仪表盘"
+  }
+ },
+ {
+  "step": "warmup",
+  "num": 18,
+  "file": "alt/alt_18_820.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"车前打开发动机舱及站在车旁的男子\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "车前打开发动机舱及站在车旁的男子"
+  }
+ },
+ {
+  "step": "warmup",
+  "num": 18,
+  "file": "alt/alt_18_826.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子在车旁讲解热车知识，未展示仪表盘\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子在车旁讲解热车知识，未展示仪表盘"
+  }
+ },
+ {
+  "step": "burn-oil",
+  "num": 21,
+  "file": "alt/alt_21_858.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子站在打开机舱的车头前，无排气管\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子站在打开机舱的车头前，无排气管"
+  }
+ },
+ {
+  "step": "burn-oil",
+  "num": 21,
+  "file": "alt/alt_21_862.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":0,\"cy\":0,\"r\":0,\"box\":[0,0,0,0],\"what\":\"画面为男子手持工具讲解，未拍到排气管出口\"}\n```",
+  "data": {
+   "found": false,
+   "cx": 0,
+   "cy": 0,
+   "r": 0,
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "what": "画面为男子手持工具讲解，未拍到排气管出口"
+  }
+ },
+ {
+  "step": "burn-oil",
+  "num": 21,
+  "file": "alt/alt_21_866.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子走向车尾准备检查，画面未见排气管出口\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子走向车尾准备检查，画面未见排气管出口"
+  }
+ },
+ {
+  "step": "burn-oil",
+  "num": 21,
+  "file": "alt/alt_21_870.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.417,\"cy\":0.548,\"r\":0.02,\"box\":[0.398,0.538,0.436,0.558],\"what\":\"后保险杠下方的排气管出口\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.417,
+   "cy": 0.548,
+   "r": 0.02,
+   "box": [
+    0.398,
+    0.538,
+    0.436,
+    0.558
+   ],
+   "what": "后保险杠下方的排气管出口"
+  }
+ },
+ {
+  "step": "burn-oil",
+  "num": 21,
+  "file": "alt/alt_21_874.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"车底侧边散落垃圾杂物的地面\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "车底侧边散落垃圾杂物的地面"
+  }
+ },
+ {
+  "step": "paint",
+  "num": 24,
+  "file": "alt/alt_24_694.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.55,\"cy\":0.78,\"r\":0.23,\"box\":[0.22,0.61,0.86,0.95],\"what\":\"白色大众车尾后保险杠漆面\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.55,
+   "cy": 0.78,
+   "r": 0.23,
+   "box": [
+    0.22,
+    0.61,
+    0.86,
+    0.95
+   ],
+   "what": "白色大众车尾后保险杠漆面"
+  }
+ },
+ {
+  "step": "paint",
+  "num": 24,
+  "file": "alt/alt_24_697.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.74,\"cy\":0.52,\"r\":0.31,\"box\":[0.35,0.22,1.0,0.88],\"what\":\"两厢车尾门和车尾右侧的白色车漆表面\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.74,
+   "cy": 0.52,
+   "r": 0.31,
+   "box": [
+    0.35,
+    0.22,
+    1,
+    0.88
+   ],
+   "what": "两厢车尾门和车尾右侧的白色车漆表面"
+  }
+ },
+ {
+  "step": "paint",
+  "num": 24,
+  "file": "alt/alt_24_701.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.35,\"cy\":0.58,\"r\":0.42,\"box\":[0.0,0.15,0.71,1.0],\"what\":\"车身白色漆面\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.35,
+   "cy": 0.58,
+   "r": 0.42,
+   "box": [
+    0,
+    0.15,
+    0.71,
+    1
+   ],
+   "what": "车身白色漆面"
+  }
+ },
+ {
+  "step": "paint",
+  "num": 24,
+  "file": "alt/alt_24_706.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.268,\"cy\":0.214,\"r\":0.268,\"box\":[0.0,0.082,0.535,0.348],\"what\":\"白色车身车顶漆面\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.268,
+   "cy": 0.214,
+   "r": 0.268,
+   "box": [
+    0,
+    0.082,
+    0.535,
+    0.348
+   ],
+   "what": "白色车身车顶漆面"
+  }
+ },
+ {
+  "step": "paint",
+  "num": 24,
+  "file": "alt/alt_24_712.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.46,\"cy\":0.46,\"r\":0.46,\"box\":[0.0,0.0,0.98,0.99],\"what\":\"白色汽车后尾门车漆表面与车标\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.46,
+   "cy": 0.46,
+   "r": 0.46,
+   "box": [
+    0,
+    0,
+    0.98,
+    0.99
+   ],
+   "what": "白色汽车后尾门车漆表面与车标"
+  }
+ },
+ {
+  "step": "owners",
+  "num": 29,
+  "file": "alt/alt_29_1096.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子站在车旁说话，未见机动车登记证书\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子站在车旁说话，未见机动车登记证书"
+  }
+ },
+ {
+  "step": "owners",
+  "num": 29,
+  "file": "alt/alt_29_1100.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"戴眼镜男子站在汽车旁面向镜头解说\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "戴眼镜男子站在汽车旁面向镜头解说"
+  }
+ },
+ {
+  "step": "owners",
+  "num": 29,
+  "file": "alt/alt_29_1104.jpg",
+  "ok": true,
+  "raw": "{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"青年男子站在白色汽车旁面对镜头说话\"}",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "青年男子站在白色汽车旁面对镜头说话"
+  }
+ },
+ {
+  "step": "owners",
+  "num": 29,
+  "file": "alt/alt_29_1108.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"画面为男子站立讲话，未展示机动车登记证书\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "画面为男子站立讲话，未展示机动车登记证书"
+  }
+ },
+ {
+  "step": "mileage",
+  "num": 30,
+  "file": "alt/alt_30_1150.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"手在检查车门上的车窗升降按键\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "手在检查车门上的车窗升降按键"
+  }
+ },
+ {
+  "step": "mileage",
+  "num": 30,
+  "file": "alt/alt_30_1160.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"汽车中控空调旋钮及控制面板\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "汽车中控空调旋钮及控制面板"
+  }
+ },
+ {
+  "step": "mileage",
+  "num": 30,
+  "file": "alt/alt_30_1170.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"戴眼镜男子站在白色汽车旁面对镜头说话\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "戴眼镜男子站在白色汽车旁面对镜头说话"
+  }
+ },
+ {
+  "step": "mileage",
+  "num": 30,
+  "file": "alt/alt_30_1180.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"戴眼镜男子站车前讲解，无手机屏幕特写\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "戴眼镜男子站车前讲解，无手机屏幕特写"
+  }
+ },
+ {
+  "step": "mileage",
+  "num": 30,
+  "file": "alt/alt_30_1190.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子站在车旁说话，未出现手机屏幕\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子站在车旁说话，未出现手机屏幕"
+  }
+ },
+ {
+  "step": "wear",
+  "num": 31,
+  "file": "alt/alt_30_1148.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.2,\"cy\":0.52,\"r\":0.18,\"box\":[0.03,0.35,0.38,0.69],\"what\":\"车门扶手上的车窗升降开关按键\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.2,
+   "cy": 0.52,
+   "r": 0.18,
+   "box": [
+    0.03,
+    0.35,
+    0.38,
+    0.69
+   ],
+   "what": "车门扶手上的车窗升降开关按键"
+  }
+ },
+ {
+  "step": "wear",
+  "num": 31,
+  "file": "alt/alt_31_1152.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.66,\"cy\":0.58,\"r\":0.18,\"box\":[0.46,0.46,0.87,0.72],\"what\":\"手正在触摸检查的车门扶手拉槽\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.66,
+   "cy": 0.58,
+   "r": 0.18,
+   "box": [
+    0.46,
+    0.46,
+    0.87,
+    0.72
+   ],
+   "what": "手正在触摸检查的车门扶手拉槽"
+  }
+ },
+ {
+  "step": "wear",
+  "num": 31,
+  "file": "alt/alt_31_1156.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.56,\"cy\":0.76,\"r\":0.2,\"box\":[0.35,0.57,0.77,0.95],\"what\":\"车门内饰板上的升降窗按键控制面板\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.56,
+   "cy": 0.76,
+   "r": 0.2,
+   "box": [
+    0.35,
+    0.57,
+    0.77,
+    0.95
+   ],
+   "what": "车门内饰板上的升降窗按键控制面板"
+  }
+ },
+ {
+  "step": "hood",
+  "num": 12,
+  "file": "raw_12_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"画面为机舱蓄电池及翼子板侧，未拍到机盖螺栓\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "画面为机舱蓄电池及翼子板侧，未拍到机盖螺栓"
+  }
+ },
+ {
+  "step": "hood",
+  "num": 12,
+  "file": "raw_12_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.425,\"cy\":0.435,\"r\":0.057,\"box\":[0.378,0.378,0.472,0.492],\"what\":\"机盖铰链固定螺栓螺母\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.425,
+   "cy": 0.435,
+   "r": 0.057,
+   "box": [
+    0.378,
+    0.378,
+    0.472,
+    0.492
+   ],
+   "what": "机盖铰链固定螺栓螺母"
+  }
+ },
+ {
+  "step": "hood",
+  "num": 12,
+  "file": "alt/alt_12_544.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.429,\"cy\":0.401,\"r\":0.043,\"box\":[0.392,0.379,0.468,0.424],\"what\":\"机盖铰链上的固定螺栓\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.429,
+   "cy": 0.401,
+   "r": 0.043,
+   "box": [
+    0.392,
+    0.379,
+    0.468,
+    0.424
+   ],
+   "what": "机盖铰链上的固定螺栓"
+  }
+ },
+ {
+  "step": "hood",
+  "num": 12,
+  "file": "alt/alt_12_550.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.447,\"cy\":0.416,\"r\":0.026,\"box\":[0.421,0.4,0.473,0.432],\"what\":\"机盖铰链上的固定螺栓\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.447,
+   "cy": 0.416,
+   "r": 0.026,
+   "box": [
+    0.421,
+    0.4,
+    0.473,
+    0.432
+   ],
+   "what": "机盖铰链上的固定螺栓"
+  }
+ },
+ {
+  "step": "hood",
+  "num": 12,
+  "file": "alt/alt_12_556.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.452,\"cy\":0.369,\"r\":0.038,\"box\":[0.42,0.345,0.485,0.395],\"what\":\"手指指向的机盖铰链固定螺栓\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.452,
+   "cy": 0.369,
+   "r": 0.038,
+   "box": [
+    0.42,
+    0.345,
+    0.485,
+    0.395
+   ],
+   "what": "手指指向的机盖铰链固定螺栓"
+  }
+ },
+ {
+  "step": "airbag-dash",
+  "num": 9,
+  "file": "raw_09_a.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子站在车旁拉开车门，车窗倒映着周围建筑\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子站在车旁拉开车门，车窗倒映着周围建筑"
+  }
+ },
+ {
+  "step": "airbag-dash",
+  "num": 9,
+  "file": "raw_09_b.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"车门打开视角下的驾驶室及仪表台全貌，未特写螺丝\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "车门打开视角下的驾驶室及仪表台全貌，未特写螺丝"
+  }
+ },
+ {
+  "step": "airbag-dash",
+  "num": 9,
+  "file": "alt/alt_09_486.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"室外停车场人物走向车门，未展示仪表台侧面螺丝\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "室外停车场人物走向车门，未展示仪表台侧面螺丝"
+  }
+ },
+ {
+  "step": "airbag-dash",
+  "num": 9,
+  "file": "alt/alt_09_500.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"室外停车场白色汽车外观与柯基犬，未拍仪表台\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "室外停车场白色汽车外观与柯基犬，未拍仪表台"
+  }
+ },
+ {
+  "step": "airbag-dash",
+  "num": 9,
+  "file": "alt/alt_09_460.jpg",
+  "ok": true,
+  "raw": "{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":null,\"what\":\"男子走向停放在室外的白色大众车车头\"}",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": null,
+   "what": "男子走向停放在室外的白色大众车车头"
+  }
+ },
+ {
+  "step": "airbag-dash",
+  "num": 9,
+  "file": "alt/alt_09_464.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子站在白色轿车旁正准备打开车门\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子站在白色轿车旁正准备打开车门"
+  }
+ },
+ {
+  "step": "airbag-dash",
+  "num": 9,
+  "file": "alt/alt_09_468.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"检测人员弯腰探身车门，未露出螺丝特写\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "检测人员弯腰探身车门，未露出螺丝特写"
+  }
+ },
+ {
+  "step": "airbag-dash",
+  "num": 9,
+  "file": "alt/alt_09_471.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"男子弯腰探身进车门，身体遮挡了仪表台\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "男子弯腰探身进车门，身体遮挡了仪表台"
+  }
+ },
+ {
+  "step": "airbag-dash",
+  "num": 9,
+  "file": "alt/alt_09_474.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":false,\"cx\":null,\"cy\":null,\"r\":null,\"box\":[],\"what\":\"手正扒开饰板边缘缝隙，螺丝尚未露出来\"}\n```",
+  "data": {
+   "found": false,
+   "cx": null,
+   "cy": null,
+   "r": null,
+   "box": [],
+   "what": "手正扒开饰板边缘缝隙，螺丝尚未露出来"
+  }
+ },
+ {
+  "step": "airbag-dash",
+  "num": 9,
+  "file": "alt/alt_09_477.jpg",
+  "ok": true,
+  "raw": "```json\n{\"found\":true,\"cx\":0.35,\"cy\":0.354,\"r\":0.045,\"box\":[0.305,0.323,0.395,0.385],\"what\":\"手指指向的仪表台侧面内部固定螺丝\"}\n```",
+  "data": {
+   "found": true,
+   "cx": 0.35,
+   "cy": 0.354,
+   "r": 0.045,
+   "box": [
+    0.305,
+    0.323,
+    0.395,
+    0.385
+   ],
+   "what": "手指指向的仪表台侧面内部固定螺丝"
+  }
+ }
+]
