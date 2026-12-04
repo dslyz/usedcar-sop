@@ -1,7 +1,9 @@
 <!--
   ============================================================================
-  发布前请把本文件中所有 dslyz 占位符替换为你的 GitHub 用户名。
-  Before publishing, replace every dslyz placeholder with your GitHub username.
+  项目：二手车检测标准 SOP · Used-Car Inspection SOP
+  仓库：https://github.com/dslyz/usedcar-sop
+  站点：https://dslyz.github.io/usedcar-sop/
+  内容来源：抖音《一两万的二手车怎么验车，要注意事项分享》（UP 主：南昌研究生小武）
   ============================================================================
 -->
 
