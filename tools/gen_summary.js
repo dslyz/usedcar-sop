@@ -21,7 +21,8 @@ p('> (case study: a 2013 Volkswagen POLO). Sections 1–8 are organised by topic
 p('> principles, tools, paint-gauge values, crash checks, replaced parts, running checks,');
 p('> post-purchase budget and paperwork — and section 9 maps every single step to the exact');
 p('> shot in the video where the inspection point appears (the same frames are circled in red');
-p('> inside the web app). The web app itself is bilingual; see the [project README](../README.md).');
+p('> inside the web app). The web app itself is bilingual; see the [project README](../README.md) or the');
+p('> [English version](../README_EN.md).');
 p('');
 p('---');
 p('');
