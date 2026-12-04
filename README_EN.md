@@ -9,6 +9,7 @@
 
 # 🚗 Used-Car Inspection SOP · 二手车检测标准 SOP
 
+[![Live site](https://img.shields.io/badge/live%20site-2ea44f)](https://dslyz.github.io/usedcar-sop/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Zero dependencies](https://img.shields.io/badge/dependencies-0-success.svg)](#how-it-works)
 [![Works offline](https://img.shields.io/badge/offline-100%25-blue.svg)](#quick-start)
@@ -20,6 +21,9 @@
 **[中文](README.md) | [English](README_EN.md)**
 
 > **In one line** —— A 21-minute used-car inspection lesson from TikTok, rebuilt as a 33-step web checklist you can open on your phone right at the lot.
+
+**▶ Live site: <https://dslyz.github.io/usedcar-sop/>**
+(Deployed on GitHub Pages — works in a mobile browser too; add it to your home screen and use it like an app at the car lot)
 
 ![Main interface: a 33-step sidebar on the left, a rotatable 3D car body with orange inspection markers in the middle, and real-footage photos circled in red with verdict tables on the right](assets/screenshot-step.png)
 
@@ -153,7 +157,7 @@ For traceability, review and archiving, **the original video file is published w
 
 ## What is this
 
-A **single-page, fully static web app** for inspecting a used car before you buy it. On the left, a 33-step checklist. In the middle, a rotatable 3D car body with orange markers showing you *where* on the car to look. On the right, the explanation for that step — what to check, how to check it, the pass/fail criteria, the common traps — plus **real frames taken from the original video, with a red circle drawn exactly on the part you need to inspect**.
+A **single-page, fully static web app** for inspecting a used car before you buy it — **live at <https://dslyz.github.io/usedcar-sop/>**. On the left, a 33-step checklist. In the middle, a rotatable 3D car body with orange markers showing you *where* on the car to look. On the right, the explanation for that step — what to check, how to check it, the pass/fail criteria, the common traps — plus **real frames taken from the original video, with a red circle drawn exactly on the part you need to inspect**.
 
 It is not a knowledge dump. It is a **checklist you can take to the car lot**.
 
@@ -200,13 +204,23 @@ I also wrote a small 3D car body so the inspection point is never something you 
 
 ## Quick start
 
+**Option 1: open it online (fastest)**
+
+👉 <https://dslyz.github.io/usedcar-sop/>
+
+Works in a mobile browser too. At the car lot, "add to home screen" and use it like an app.
+
+**Option 2: download it and double-click**
+
 ```bash
 git clone https://github.com/dslyz/usedcar-sop.git
 cd usedcar-sop
 open index.html          # macOS — that is all you need
 ```
 
-`index.html` is entirely self-contained: no install, no build, no network. To reach it from your phone over the LAN:
+`index.html` is entirely self-contained: no install, no build, no network.
+
+**Option 3: serve it locally on the LAN** (to reach it from your phone):
 
 ```bash
 python3 -m http.server 8899

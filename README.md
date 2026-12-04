@@ -9,6 +9,7 @@
 
 # 🚗 二手车检测标准 SOP · Used-Car Inspection SOP
 
+[![Live site](https://img.shields.io/badge/live%20site-2ea44f)](https://dslyz.github.io/usedcar-sop/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Zero dependencies](https://img.shields.io/badge/dependencies-0-success.svg)](#技术实现)
 [![Works offline](https://img.shields.io/badge/offline-100%25-blue.svg)](#快速开始)
@@ -20,6 +21,9 @@
 **[中文](README.md) | [English](README_EN.md)**
 
 > **一句话** —— 把抖音上 21 分钟的验车口诀，做成一个能带去车场、边看车边对照的 33 步网页手册。
+
+**▶ 在线体验：<https://dslyz.github.io/usedcar-sop/>**
+（GitHub Pages 部署，手机浏览器也能开，去车场时存到手机桌面即可）
 
 ![主界面：左侧 33 步导航、中间可旋转的三维车体与橙色检测位标记、右侧是原片实拍红圈标注、判定标准与避坑提醒](assets/screenshot-step.png)
 
@@ -152,7 +156,7 @@
 
 ## 这是什么
 
-一个**纯静态网页**：左边是 33 步导航，中间是可旋转的三维车体，右侧是这一步的说明、判定标准、避坑提醒，以及**从原视频里抽出来的实拍照片（红圈直接标出要看的位置）**。
+一个**纯静态网页**（**在线体验：<https://dslyz.github.io/usedcar-sop/>**）：左边是 33 步导航，中间是可旋转的三维车体，右侧是这一步的说明、判定标准、避坑提醒，以及**从原视频里抽出来的实拍照片（红圈直接标出要看的位置）**。
 
 它不是「知识点大全」，而是**一份能带去车场照着做的检查清单**。
 
@@ -201,7 +205,13 @@
 
 ## 快速开始
 
-**方式一：直接双击**
+**方式一：直接在线打开（最快，推荐）**
+
+👉 <https://dslyz.github.io/usedcar-sop/>
+
+手机浏览器也能开；去车场看车时，把它「添加到主屏幕」当 App 用。
+
+**方式二：下载到本地，双击打开**
 
 ```bash
 git clone https://github.com/dslyz/usedcar-sop.git
@@ -211,7 +221,7 @@ open index.html          # macOS
 
 `index.html` 完全独立，双击用浏览器打开即可，**不需要装任何东西、不需要联网**。
 
-**方式二：本地起个服务**（想在手机上用局域网访问时）
+**方式三：本地起个服务**（想在手机上用局域网访问时）
 
 ```bash
 cd usedcar-sop
