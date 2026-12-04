@@ -238,9 +238,13 @@ usedcar-sop/
 **实拍标注是怎么做出来的**（见 `tools/README.md`）：
 
 ```
-原视频 ──ffmpeg抽帧──▶ 候选帧 ──视觉模型定位检测位──▶ 坐标
-                                                          │
-        js/photos.js ◀──裁切+生成标注数据──────────────────┘
+原视频
+  │
+  ├─ ffmpeg 抽帧 ──────────────▶ 候选帧
+  │
+  ├─ 视觉模型定位检测位 ───────▶ 坐标 (cx, cy, r)
+  │
+  └─ 按坐标裁切 + 生成标注数据 ─▶ js/photos.js
 ```
 
 坐标与标注文案保存在 `js/photos.js` 里，每张图包含 `src / w / h / cx / cy / r / label`，红圈由前端实时绘制。
@@ -405,11 +409,13 @@ Body 3.92 m long / 1.76 m wide / 1.47 m tall, wheelbase 2.46 m, wheel diameter 0
 **How the photo annotations were produced** (see `tools/README.md`):
 
 ```
-source video ──ffmpeg frame extraction──▶ candidate frames
-                                              │
-                    vision model locates the inspection point
-                                              │
-                              crop + emit ───▶ js/photos.js
+source video
+  │
+  ├─ ffmpeg frame extraction ──▶ candidate frames
+  │
+  ├─ vision model locates it ──▶ coordinates (cx, cy, r)
+  │
+  └─ crop + emit ──────────────▶ js/photos.js
 ```
 
 Each entry in `js/photos.js` carries `src / w / h / cx / cy / r / label`; the red circle is drawn by the front end at render time.
