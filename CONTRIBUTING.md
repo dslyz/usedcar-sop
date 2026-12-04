@@ -9,7 +9,7 @@ Thanks for taking the time. This project is small and easy to contribute to.
 ## 快速上手 · Getting started
 
 ```bash
-git clone https://github.com/OWNER/usedcar-sop.git
+git clone https://github.com/dslyz/usedcar-sop.git
 cd usedcar-sop
 
 # 本地预览：直接双击 index.html 即可，无需构建
