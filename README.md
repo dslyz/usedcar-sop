@@ -10,10 +10,10 @@
 # 🚗 二手车检测标准 SOP · Used-Car Inspection SOP
 
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Zero dependencies](https://img.shields.io/badge/dependencies-0-success.svg)](#技术实现--how-it-works)
-[![Works offline](https://img.shields.io/badge/offline-100%25-blue.svg)](#快速开始--quick-start)
+[![Zero dependencies](https://img.shields.io/badge/dependencies-0-success.svg)](#技术实现)
+[![Works offline](https://img.shields.io/badge/offline-100%25-blue.svg)](#快速开始)
 [![33 steps](https://img.shields.io/badge/steps-33-informational.svg)](#33-步检测清单--the-33-step-checklist)
-[![47 photos](https://img.shields.io/badge/real%20photos-47-ff69b4.svg)](#实拍标注--real-footage-annotations)
+[![47 photos](https://img.shields.io/badge/real%20photos-47-ff69b4.svg)](#核心功能)
 [![Source video](https://img.shields.io/badge/source%20video-331%20MB-informational.svg)](#原始视频--source-video)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
